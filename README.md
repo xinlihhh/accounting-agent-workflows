@@ -16,7 +16,9 @@ The library has 50 workflows. Browse the list and read these three in full on th
 
 https://accounting-agent-workflows.760214948723.workers.dev/?utm_source=github&utm_medium=readme
 
-Leave your email there to hear when the full pack is ready.
+Buy all 50 workflows for $19 on Gumroad: [Accounting Firm AI Workflow Pack (50 workflows)](https://vendpluge.gumroad.com/l/tbapxa?utm_source=github&utm_medium=readme)
+
+The pack includes a PDF and editable Markdown files.
 
 ## Before you use these
 
