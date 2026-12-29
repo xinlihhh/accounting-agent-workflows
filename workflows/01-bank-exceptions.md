@@ -23,7 +23,7 @@ Replace names with aliases. Remove SSNs, tax IDs, full account numbers and conta
 ## Prompt
 
 ```text
-Help a US accounting firm with this task: Bank reconciliation exceptions at month-end.
+Compare the month-end bank statement with the check register. List the items the bookkeeper still needs to reconcile.
 Client or file alias: [ALIAS]
 Required records: Statement and register CSVs with dates, signed amounts, references and closing balances. Include prior open items and subsequent clearing dates.
 Source data: [PASTE REDACTED RECORDS HERE]

@@ -23,7 +23,7 @@ Replace names with aliases. Remove SSNs, tax IDs, full account numbers and conta
 ## Prompt
 
 ```text
-Help a US accounting firm with this task: Monthly client report narrative.
+Explain to the business owner why net profit changed between last month's income statement and this month's.
 Client or file alias: [ALIAS]
 Required records: Two comparable monthly income statements, reporting basis, close status and verified operating notes.
 Source data: [PASTE REDACTED RECORDS HERE]

@@ -23,7 +23,7 @@ Replace names with aliases. Remove SSNs, tax IDs, full account numbers and conta
 ## Prompt
 
 ```text
-Help a US accounting firm with this task: Polite email for missing close documents.
+Draft a short email asking the client for only the records still missing from this month's close.
 Client or file alias: [ALIAS]
 Required records: Request log, upload list, client alias, period, agreed date and approved portal label.
 Source data: [PASTE REDACTED RECORDS HERE]
